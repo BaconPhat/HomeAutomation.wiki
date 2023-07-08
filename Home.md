@@ -80,8 +80,8 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 
 ## Bits ‘n Bobs, Widgets, The Toys
 * RaspberryPi 4, if you can find it the 8GB board
-* [Zigbee Dongle]( https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/ ”SONOFF Zigbee 3.0 USB Dongle Plus Gateway”)
-* [Shelly]( https://www.shelly.cloud/en-us/products/shop#unfiltered “Shelly”)
+* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/ ”SONOFF Zigbee 3.0 USB Dongle Plus Gateway”)
+* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered “Shelly”)
   * Shelly 1-UL
   * Shelly 1PM-UL
   * Shelly 2.5 UL
