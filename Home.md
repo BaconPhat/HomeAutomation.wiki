@@ -80,15 +80,15 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 
 ## Bits ‘n Bobs, Widgets, The Toys
 * RaspberryPi 4, if you can find it the 8GB board
-* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/ ”SONOFF Zigbee 3.0 USB Dongle Plus Gateway”)
-* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered “Shelly”)
+* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
+* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
   * Shelly 1-UL
   * Shelly 1PM-UL
   * Shelly 2.5 UL
   * Shelly Plus Plug US
   * Shelly Door Window 2
   * Shelly Gas CNG
-* [Aquara](https://www.aqara.com/us/products.html “Aquara”)
+* [Aquara](https://www.aqara.com/us/products.html)
   * Door and Window Sensor
   * Motion Sensor
   * Temperature and Humidity Sensor
