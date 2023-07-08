@@ -3,6 +3,8 @@ Welcome to my Home Automation Page? Wiki? MANUAL! Woo!
 
 This is my home automation journey.   Much as there are thousands of other README's or Wiki's or blogs etc. on this topic, I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
 
+I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for.
+
 # The Seed
 am thrilled and intrigued with the idea of automation my home.  I played with a smart light switch for my front porch in the past, but I wanted to really wanted more.  I wanted to see what could be done and find out what automation could make my life better and the life of my family by eliminating daily, common annoyances we all face.
 
@@ -41,6 +43,7 @@ The guidelines were simple-
 6. TEST IT: This is critical, keep in mind the SA comes in two phases-
   1. Approval to add a thing.
   2. It’s been tested, it works, I have simulated kids using/trying to break the thing, it still works. Init.
+7. Least Cloudy: As much locally controlled as possible.  I want to unplug my internet connection and my house remain smart. This allows for the most control, locally stored data and speed.  One challenge is speed with something like Alexa using a zigbee device is latency between when I have an event trigger, to go out to the internet, Jeff Bezos monitoring my house, provide a response, then the action happen.
 
 If you cannot follow these guidelines, the likelihood of you enjoying this or expanding on this beyond what I have, may have you seeing Jesus sooner than anticipated.
 
@@ -51,7 +54,18 @@ If you’ve done any research at all, you have identified that you need widgets 
 
 ## Centralized Orchestration (Hub)
 I’ve tried multiple solutions:
-* Open Source:  all-inclusive, Commercial 
+
+* Commercial: Alexa, Google Home, HomePod
+* Purpose-buit: Hubitat, Google Nest Hub
+* Open Source:  openHAB, Home Assistant
+
+The winner by a wide margin: Home Assistant.  Commercial is out.  With Google sunsetting their Nest line, this is a reminder that my smart home needs to be mine, not some corporation that makes a business decision to change something and render my home non-functional.
+
+Next was purpose-built. Back to Nest being sunset, left Hubitat.  Hubitat was my first IoT device. It’s not easy, it’s very limited in functionality, also limited device interoperability. Nope.
+
+Last in the list is Open Source.  I played with openHAB for 15 minutes, pass.  It was not very clear on how it works; the device list is nearly non-existent and the functionality is challenging.  This left Home Assistant.  I’ve been using Home Assistant for nearly a year now, and I have been more than thrilled with it.  Its intuitive, there are thousands of community members, many many YouTube channels from newb to black belt.  Vast ocean of devices supported and very detailed functionality.
+
+Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I’m ready to start sorting out communication and bits ‘n bobs.  I would strongly encourage you to look into Home Assistant’s multiple deployment options, I may be going to a container deployment this year, jury is still out.
 
 ## Protocols
 1. Wifi: The most common- you likely have this in your home already, no need to purchase- win! I used nearly 50% of my widgets over wifi.
@@ -64,8 +78,29 @@ I’ve tried multiple solutions:
 2. ZWave: This was a solid choice when I started in a previous home, but the switches were either ugly or really stood out from a standard switch, violating guideline #3. I liked the protocol as it is very secure, but it has very limited options in the home automation realm- read hard to find and expensive. This nearly always violates guideline #4.
 3. ZigbBee: This is what the remaining 50% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article), the widgets have a super long battery life – up to a year using only a watch battery.  Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
 
+## Bits ‘n Bobs, Widgets, The Toys
+* RaspberryPi 4, if you can find it the 8GB board
+* [Zigbee Dongle:]( https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/ ”SONOFF Zigbee 3.0 USB Dongle Plus Gateway”)
+* [Shelly:]( https://www.shelly.cloud/en-us/products/shop#unfiltered “Shelly”)
+  * Shelly 1-UL
+  * Shelly 1PM-UL
+  * Shelly 2.5 UL
+  * Shelly Plus Plug US
+  * Shelly Door Window 2
+  * Shelly Gas CNG
+* [Aquara:](https://www.aqara.com/us/products.html “Aquara”)
+  * Door and Window Sensor
+  * Motion Sensor
+  * Temperature and Humidity Sensor
+  * Water Leak Sensor
+  * Vibration Sensor
+  * Mini Switch
+
 
 # Lets Go Already!
-For me, the project started very simply- How do I automate my front porch light? I tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
 
-
+ ## Porch Lights Timers
+**Summary:** For me, the project started very simply- how do I automate my front porch light?
+**Challenge:** I have tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup for the seasons. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
+**Solution:** This is where Home Assistant started its use in my home. I was able to install a Shelly 1 in the wall, set Home Assistant to follow the sun, and set trigger for sunset, turn lights on.
+**How I did it:** Tomorrow.
