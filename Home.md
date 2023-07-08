@@ -100,7 +100,11 @@ Now that Iâ€™ve chosen Home Assistant, running on a dedicated RaspberryPi 4, Iâ€
 # Lets Go Already!
 
  ## Porch Lights Timers
+
 **Summary:** For me, the project started very simply- how do I automate my front porch light?
+
 **Challenge:** I have tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup for the seasons. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
+
 **Solution:** This is where Home Assistant started its use in my home. I was able to install a Shelly 1 in the wall, set Home Assistant to follow the sun, and set trigger for sunset, turn lights on.
+
 **How I did it:** Tomorrow.
