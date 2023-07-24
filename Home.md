@@ -79,15 +79,8 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 3. ZigbBee: This is what the remaining 50% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article), the widgets have a super long battery life – up to a year using only a watch battery.  Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
 
 ## Bits ‘n Bobs, Widgets, The Toys
+All of these are listed as part of the native Devices & Services built into Home Assistant:
 * RaspberryPi 4, if you can find it the 8GB board
-* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
-* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
-  * Shelly 1-UL
-  * Shelly 1PM-UL
-  * Shelly 2.5 UL
-  * Shelly Plus Plug US
-  * Shelly Door Window 2
-  * Shelly Gas CNG
 * [Aquara](https://www.aqara.com/us/products.html)
   * Door and Window Sensor
   * Motion Sensor
@@ -95,6 +88,46 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
   * Water Leak Sensor
   * Vibration Sensor
   * Mini Switch
+* Apple TV 4K (both 1st and 2nd Generation)
+* Broadlink
+  * RM4 Pro
+  * RM4 mini
+* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomac the prices of a Nest
+* Logitech Harmony Hub & Remote
+* Plex Server
+* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
+  * Shelly 1-UL
+  * Shelly 1PM-UL
+  * Shelly 2.5 UL
+  * Shelly Plus Plug US
+  * Shelly Door Window 2
+  * Shelly Gas CNG
+* TP-Link Kasa Smart Light strip
+* Unifi Network Equipment
+* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
+
+
+## Automations List:
+* Alert - Door Opened (little one's bedroom doors, story below)
+* Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector)
+* Alert - Garage Service Door Ajar
+* Alert - Gas Detected (Natrual Gas)
+* Alert - Laundry - Dryer
+* Alert - Laundry - Washer
+* Alert - Low battery level detection
+* Alert - Master Therm - Below 55
+* Bathroom Fan - Basement - Left On
+* Bathroom Fan - Basement - Shower Humidity
+* Bathroom Fan - Elaina - Left On
+* Bathroom Fan - Elaina - Shower Humidity
+* Bathroom Fan - Master - Left On
+* Bathroom Fan - Master - Shower Humidity
+* Bathroom Fan - Master - Water Closet - Left On
+* Bathroom Fan - Powder - Left On
+* Bathroom Fan - Toby_Leo - Left On
+* Bathroom Fan - Toby_Leo - Shower Humidity
+* Bedroom - Master - Magic Button -Lights
+* Cell Phones - Charge me!
 
 
 # Lets Go Already!
