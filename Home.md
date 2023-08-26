@@ -80,7 +80,7 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 
 ## Bits ‘n Bobs, Widgets, The Toys
 All of these are listed as part of the native Devices & Services built into Home Assistant:
-* RaspberryPi 4, if you can find it the 8GB board
+* [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
 * [Aquara](https://www.aqara.com/us/products.html)
   * Door and Window Sensor
   * Motion Sensor
@@ -88,7 +88,7 @@ All of these are listed as part of the native Devices & Services built into Home
   * Water Leak Sensor
   * Vibration Sensor
   * Mini Switch
-* Apple TV 4K (both 1st and 2nd Generation)
+* [Apple TV 4K](https://www.apple.com/apple-tv-4k/) (both 1st and 2nd Generation)
 * Broadlink
   * RM4 Pro
   * RM4 mini
