@@ -20,7 +20,7 @@ What am I solving for?  Why do this at all?  More than just some nerdy plaything
 
 I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
 
-I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider:
+I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider: <br>
 <a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 # Why?
@@ -30,15 +30,15 @@ What am I solving for?  Why do this at all?  More than just some nerdy plaything
 # Security
 The first thing, always, you must keep in mind is home security.  This is not a “I hope my wifi password is not easy to break”, this is very much a “I hope no one war-drives past my house with an antenna inside a Pringles can and takes over my family’s way of being”.  Not to be daisy downer, and of course this is an extreme, but it is serious and needs to be first on the list.
 
-Given all the easy gadgets out there like a Flipper Zero, I don’t want my Family’s safety to ever be an option to be at-risk.  That said, I do not have any automated security system or smart door locks. I want to make sure that someone must be physically present to be a risk, so that risk is met with overwhelming force of me in my boxers and my shotgun.  It’s my Family, I don’t mess around- binary state: risk/no risk.
+Given all the easy gadgets out there like a Flipper Zero, I don’t want my Family’s safety to ever be an option to be at-risk.  That said, I do not have any automated security system or smart door locks. I want to make sure that someone must be physically present to be a risk, so that risk is met with overwhelming force of me in my boxers and my shotgun.  It’s my Family, binary state: risk/no risk.
 
 
 # More guidelines than actual rules... (rules)
-The guidelines were simple-
+
 1. "The SA": This is guideline #1 in ANY home automation, if this guideline is not followed, the rest does not matter, you’re done reading this, move on with your life:
-  * SA = Spousal Approval- it’s all that matters
-  * Frustration Level = none. If this is violated, you’re done reading this, move on with your life.
-  * Neglect = If you’re spending more time on this than you are your spouse/Family, or the perception of or ‘I feel like you don’t spend time with me for this project you’re doing’, you’re done reading this, move on with your life.
+   - SA = Spousal Approval- it’s all that matters
+   - Frustration Level = none. If this is violated, you’re done reading this, move on with your life.
+   - Neglect = If you’re spending more time on this than you are your spouse/Family, or the perception of or ‘I feel like you don’t spend time with me for this project you’re doing’, you’re done reading this, move on with your life.
 2. Simple To Use: I needed anything I used to be simple for anyone in my family (non-nerdy wife and 5 kids of varying ages) or guests, to be able to operate anything simply and intuitively.
 3. Anti-Ugly: I don't want to see ugly widgets on shelves or odd-looking light switches with multiple buttons on it, or disco-enabled light bulbs or anything that. I want my home to look like a home not a grade-school science fair. In this guideline, your spouse is the volcano, she will erupt, thus violating guideline #1.
 4. Cost: I don’t have an extravagant budget. I don’t own a 3D printer, I don’t want to buy lots of little parts that may or may not work depending on the widgets mood.  I need things that I can order from an Amazon/Target/Walmart to get the job done without spending a fortune. I also wanted to save money- detailed later. 
