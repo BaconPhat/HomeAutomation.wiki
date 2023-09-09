@@ -3,7 +3,7 @@ Welcome to my Home Automation Page? Wiki? MANUAL! Woo!
 
 This is my home automation journey.   Much as there are thousands of other README's or Wiki's or blogs etc. on this topic, I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
 
-I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider [<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="baconphat" data-color="#FFDD00" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>]
+I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider <a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 # Why?
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the daily modern frustrating questions:
