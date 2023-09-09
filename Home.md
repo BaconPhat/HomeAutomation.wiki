@@ -3,10 +3,7 @@ Welcome to my Home Automation Page? Wiki? MANUAL! Woo!
 
 This is my home automation journey.   Much as there are thousands of other README's or Wiki's or blogs etc. on this topic, I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
 
-I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for.
-
-# The Seed
-I am thrilled and intrigued with the idea of automation my home.  I played with a smart light switch for my front porch in the past, but I wanted to really wanted more.  I wanted to see what could be done and find out what automation could make my life better and the life of my family by eliminating daily, common annoyances we all face.
+I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider [<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="baconphat" data-color="#FFDD00" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>]
 
 # Why?
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the daily modern frustrating questions:
@@ -59,7 +56,7 @@ I’ve tried multiple solutions:
 * Purpose-buit: Hubitat, Google Nest Hub
 * Open Source:  openHAB, Home Assistant
 
-The winner by a wide margin: Home Assistant.  Commercial is out.  With Google sunsetting their Nest line, this is a reminder that my smart home needs to be mine, not some corporation that makes a business decision to change something and render my home non-functional.
+The winner by a wide margin for me is Home Assistant.  Commercial is out.  With Google sunsetting their Nest line, this is a reminder that my smart home needs to be mine, not some corporation that makes a business decision to change something and render my home non-functional.
 
 Next was purpose-built. Back to Nest being sunset, left Hubitat.  Hubitat was my first IoT device. It’s not easy, it’s very limited in functionality, also limited device interoperability. Nope.
 
@@ -80,41 +77,43 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 
 ## Hardware I use
 All of these are listed as part of the native Devices & Services built into Home Assistant, so you don't have to download extras or drivers or anything not already part of the base install.
-* [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
-* [Aquara](https://www.aqara.com/us/products.html)
-  * Door and Window Sensor
-  * Motion Sensor
-  * Temperature and Humidity Sensor
-  * Water Leak Sensor
-  * Vibration Sensor
-  * Mini Switch
-* [Apple TV 4K](https://www.apple.com/apple-tv-4k/) (both 1st and 2nd Generation)
-* Broadlink
-  * RM4 Pro
-  * RM4 mini
-* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomach the prices of a Nest
-* Logitech Harmony Hub & Remote
-* Plex Server
-* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
-  * Shelly 1-UL
-  * Shelly 1PM-UL
-  * Shelly 2.5 UL
-  * Shelly Plus Plug US
-  * Shelly Door Window 2
-  * Shelly Gas CNG
-* [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
-* [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
-* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
+<details>
+  <summary>Click here to expand</sumary>
+    * [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
+    * [Aquara](https://www.aqara.com/us/products.html)
+      * Door and Window Sensor
+      * Motion Sensor
+      * Temperature and Humidity Sensor
+      * Water Leak Sensor
+      * Vibration Sensor
+      * Mini Switch
+    * [Apple TV 4K](https://www.apple.com/apple-tv-4k/) (both 1st and 2nd Generation)
+    * Broadlink
+      * RM4 Pro
+      * RM4 mini
+    * Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomach the prices of a Nest
+    * Logitech Harmony Hub & Remote
+    * Plex Server
+    * [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
+      * Shelly 1-UL
+      * Shelly 1PM-UL
+      * Shelly 2.5 UL
+      * Shelly Plus Plug US
+      * Shelly Door Window 2
+      * Shelly Gas CNG
+    * [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
+    * [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
+    * [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
+</detail>
 
 
 ## Automations List:
 
-| State | Name |
+| State | Challenge Level |  Name |
 |------------ |-------------|
-| :white_check_mark: | Alerts - Cell Phones - Charge me! |
-| :x: | Alerts - Dog Fed |
-
-* Alert - Door Opened (little one's bedroom doors, story below)
+| :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
+| :x: | Intermediate | Alerts - Dog Fed |
+| :white_check_mark: | Advanced | Alert - Door Opened - Younglings |
 * Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector)
 * Alert - Garage Service Door Ajar
 * Alert - Gas Detected (Natrual Gas)
@@ -139,7 +138,6 @@ All of these are listed as part of the native Devices & Services built into Home
 # Projects
 
 ## Porch Lights Timers
- **Difficulty:** Easy
 
 **Summary:** This is where Home Assistant started its use in my home. For me, the project started very simply- how do I automate my front porch light?
 
