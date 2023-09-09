@@ -36,9 +36,9 @@ Given all the easy gadgets out there like a Flipper Zero, I don’t want my Fami
 # More guidelines than actual rules... (rules)
 
 1. "The SA": This is guideline #1 in ANY home automation, if this guideline is not followed, the rest does not matter, you’re done reading this, move on with your life:
-   - SA = Spousal Approval- it’s all that matters
-   - Frustration Level = none. If this is violated, you’re done reading this, move on with your life.
-   - Neglect = If you’re spending more time on this than you are your spouse/Family, or the perception of or ‘I feel like you don’t spend time with me for this project you’re doing’, you’re done reading this, move on with your life.
+  - SA = Spousal Approval- it’s all that matters
+  - Frustration Level = none. If this is violated, you’re done reading this, move on with your life.
+  - Neglect = If you’re spending more time on this than you are your spouse/Family, or the perception of or ‘I feel like you don’t spend time with me for this project you’re doing’, you’re done reading this, move on with your life.
 2. Simple To Use: I needed anything I used to be simple for anyone in my family (non-nerdy wife and 5 kids of varying ages) or guests, to be able to operate anything simply and intuitively.
 3. Anti-Ugly: I don't want to see ugly widgets on shelves or odd-looking light switches with multiple buttons on it, or disco-enabled light bulbs or anything that. I want my home to look like a home not a grade-school science fair. In this guideline, your spouse is the volcano, she will erupt, thus violating guideline #1.
 4. Cost: I don’t have an extravagant budget. I don’t own a 3D printer, I don’t want to buy lots of little parts that may or may not work depending on the widgets mood.  I need things that I can order from an Amazon/Target/Walmart to get the job done without spending a fortune. I also wanted to save money- detailed later. 
