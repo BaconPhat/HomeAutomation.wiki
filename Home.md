@@ -111,7 +111,7 @@ All of these are listed as part of the native Devices & Services built into Home
 
 | State | Name |
 |------------ |-------------|
-| :heavy_check_mark: | Alerts - Cell Phones - Charge me! |
+| :white_check_mark: | Alerts - Cell Phones - Charge me! |
 | :x: | Alerts - Dog Fed |
 
 * Alert - Door Opened (little one's bedroom doors, story below)
