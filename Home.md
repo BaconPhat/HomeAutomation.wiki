@@ -1,27 +1,31 @@
-Welcome to my Home Automation Page? Wiki? MANUAL! Woo!
-
-
-This is my home automation journey.   Much as there are thousands of other README's or Wiki's or blogs etc. on this topic, I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
-
-I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for.
-
-If you find this content useful, please consider <a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
-
-# Why?
-What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the daily modern frustrating questions:
-
+Modern daily home life quetions:
 * Who's turn is it to empty the dishwasher?
 * Why is the bathroom fan still on after 2 hours?
 * Who’s turn is it to take out the trash?
+* Did I turn on/off the porch lights?
 * Are the kids awake or out of their rooms when they shouldn’t be?
-* Are the lights on in the _______ room still on?
+* Why are the lights in the _______ room still on?
 * Is the garage door closed?
-* Is the laundry machine done?
+* Does the laundry need to be transfered?
 * Is the laundry dryer done?
 * Are the doors locked?
 * When we go on vacation or some weekend excursion, can I simulate we are still home?
 
-This is a small list of what I am solving for, or at least figure out a way to limit the frustration of some of these common challenges.
+What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of or at least figure out a way to limit the frustration of some of these common challenges.
+
+
+
+
+# Welcome to my Home Automation Page? Wiki? MANUAL! Woo!
+
+I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
+
+I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider:
+<a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
+# Why?
+What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
+
 
 # Security
 The first thing, always, you must keep in mind is home security.  This is not a “I hope my wifi password is not easy to break”, this is very much a “I hope no one war-drives past my house with an antenna inside a Pringles can and takes over my family’s way of being”.  Not to be daisy downer, and of course this is an extreme, but it is serious and needs to be first on the list.
