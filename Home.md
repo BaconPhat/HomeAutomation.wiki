@@ -92,7 +92,7 @@ All of these are listed as part of the native Devices & Services built into Home
 * Broadlink
   * RM4 Pro
   * RM4 mini
-* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomac the prices of a Nest
+* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomach the prices of a Nest
 * Logitech Harmony Hub & Remote
 * Plex Server
 * [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
@@ -102,8 +102,8 @@ All of these are listed as part of the native Devices & Services built into Home
   * Shelly Plus Plug US
   * Shelly Door Window 2
   * Shelly Gas CNG
-* TP-Link Kasa Smart Light strip
-* Unifi Network Equipment
+* [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
+* [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
 * [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
 
 
@@ -132,12 +132,15 @@ All of these are listed as part of the native Devices & Services built into Home
 
 # Lets Go Already!
 
- ## Porch Lights Timers
+## Porch Lights Timers
+ **Difficulty: Easy
 
-**Summary:** For me, the project started very simply- how do I automate my front porch light?
+**Summary:** This is where Home Assistant started its use in my home. For me, the project started very simply- how do I automate my front porch light?
 
 **Challenge:** I have tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup for the seasons. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
 
-**Solution:** This is where Home Assistant started its use in my home. I was able to install a Shelly 1 in the wall, set Home Assistant to follow the sun, and set trigger for sunset, turn lights on.
+**Solution:** I was able to install a Shelly 1 in the wall, set Home Assistant to follow the sun, and set trigger for sunset, turn lights on.
 
 **How I did it:** Tomorrow.
+
+
