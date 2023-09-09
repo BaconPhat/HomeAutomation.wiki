@@ -108,8 +108,8 @@ All of these are listed as part of the native Devices & Services built into Home
 
 
 ## Automations List:
-[x] Alerts - Cell Phones - Charge me!
-[] Alerts - Dog Fed
+- [x] Alerts - Cell Phones - Charge me!
+- [ ] Alerts - Dog Fed
 * Alert - Door Opened (little one's bedroom doors, story below)
 * Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector)
 * Alert - Garage Service Door Ajar
