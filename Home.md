@@ -6,7 +6,7 @@ This is my home automation journey.   Much as there are thousands of other READM
 I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for.
 
 # The Seed
-am thrilled and intrigued with the idea of automation my home.  I played with a smart light switch for my front porch in the past, but I wanted to really wanted more.  I wanted to see what could be done and find out what automation could make my life better and the life of my family by eliminating daily, common annoyances we all face.
+I am thrilled and intrigued with the idea of automation my home.  I played with a smart light switch for my front porch in the past, but I wanted to really wanted more.  I wanted to see what could be done and find out what automation could make my life better and the life of my family by eliminating daily, common annoyances we all face.
 
 # Why?
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the daily modern frustrating questions:
@@ -78,8 +78,8 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 2. ZWave: This was a solid choice when I started in a previous home, but the switches were either ugly or really stood out from a standard switch, violating guideline #3. I liked the protocol as it is very secure, but it has very limited options in the home automation realm- read hard to find and expensive. This nearly always violates guideline #4.
 3. ZigbBee: This is what the remaining 50% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article), the widgets have a super long battery life – up to a year using only a watch battery.  Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
 
-## Bits ‘n Bobs, Widgets, The Toys
-All of these are listed as part of the native Devices & Services built into Home Assistant:
+## Hardware I use
+All of these are listed as part of the native Devices & Services built into Home Assistant, so you don't have to download extras or drivers or anything not already part of the base install.
 * [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
 * [Aquara](https://www.aqara.com/us/products.html)
   * Door and Window Sensor
@@ -130,10 +130,10 @@ All of these are listed as part of the native Devices & Services built into Home
 * Cell Phones - Charge me!
 
 
-# Lets Go Already!
+# Projects
 
 ## Porch Lights Timers
- **Difficulty: Easy
+ **Difficulty:** Easy
 
 **Summary:** This is where Home Assistant started its use in my home. For me, the project started very simply- how do I automate my front porch light?
 
