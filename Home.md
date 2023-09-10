@@ -42,7 +42,7 @@ Given all the easy gadgets out there like a Flipper Zero, I don’t want my Fami
 <br>
 
 ![Security](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Guidelines_Than_Actual_Rules.jpg)
-# More guidelines than actual rules... (rules)
+# Guidelines than actual rules... (rules)
 
 1. "The SA": This is guideline #1 in ANY home automation, if this guideline is not followed, the rest does not matter, you’re done reading this, move on with your life:
    - SA = Spousal Approval- it’s all that matters
@@ -59,11 +59,23 @@ Given all the easy gadgets out there like a Flipper Zero, I don’t want my Fami
 
 If you cannot follow these guidelines, the likelihood of you enjoying this or expanding on this beyond what I have, may have you seeing Jesus sooner than anticipated.
 
+<br>
+<br>
+<br>
+<br>
+
+![Approch](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Approch.jpg)
 # Approach
-As detailed in Guideline #1, the SA is key to the rest of this project, really life, but I digress. Based on guideline #1, I was able to formulate the remaining guidelines.  This is critical that you get not only approval but some degree of buy-in from your Spouse. This allows for you to get some ‘tinker time’ and allows for a grace-period while testing, thus complying with guideline #1 and guideline #6.
+As detailed in Guideline #1, the SA is key to the rest of this project, really life. Based on guideline #1, I was able to formulate the remaining guidelines.  This is critical that you get not only approval but some degree of buy-in from your Spouse. This allows for you to get some ‘tinker time’ and allows for a grace-period while testing, thus complying with guideline #1 and guideline #6.
 
-If you’ve done any research at all, you have identified that you need widgets to do things, and a centralized orchestrator (hub) to communicate to/from the widgets.  These things all communicate through something called a protocol.  There are several, some you’re likely familiar with- wifi (the most common), ZWave, Zigbee and now Matter.  
+If you’ve done any research at all, you have identified that you need widgets to do things, and a centralized orchestrator (hub) to communicate to/from the widgets.  These things all communicate through something called a protocol.  There are several, some you’re likely familiar with- wifi (the most common), ZWave, Zigbee and now Matter. Lets walk through the three components
 
+<br>
+<br>
+<br>
+<br>
+
+![Hub](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/HomeAssistant.jpg)
 ## Centralized Orchestration (Hub)
 I’ve tried multiple solutions:
 
