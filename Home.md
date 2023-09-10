@@ -121,7 +121,7 @@ All of these are listed as part of the native Devices & Services built into Home
 | :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
 | :x: | Intermediate | Alerts - Dog Fed |
 | :white_check_mark: | Advanced | Alert - Door Opened - Younglings (Story below) |
-| :white_check_mark: | Intermediate | Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector) |
+| :white_check_mark: | Intermediate | Alert - Front Door Motion Detection <br> (video notification to phones, TV and Theater Projector) |
 
 * Alert - Garage Service Door Ajar
 * Alert - Gas Detected (Natrual Gas)
