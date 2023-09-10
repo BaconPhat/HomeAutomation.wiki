@@ -24,7 +24,8 @@ I am not sponsored, I am not promoting specific devices, this is just sharing wh
 ![Why?](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Why.jpg)
 # Why?
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
-
+<br>
+<br>
 
 ![Security](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Security.jpg)
 # Security
@@ -110,17 +111,18 @@ All of these are listed as part of the native Devices & Services built into Home
     * [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
     * [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
     * [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
-</detail>
+</details>
 
 
-## Automations List:
+## Automations Index:
 
 | State | Challenge Level |  Name |
-|------------ |-------------|
+|-------|-----------------|-------|
 | :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
 | :x: | Intermediate | Alerts - Dog Fed |
 | :white_check_mark: | Advanced | Alert - Door Opened - Younglings (Story below) |
 | :white_check_mark: | Intermediate | Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector) |
+
 * Alert - Garage Service Door Ajar
 * Alert - Gas Detected (Natrual Gas)
 * Alert - Laundry - Dryer
