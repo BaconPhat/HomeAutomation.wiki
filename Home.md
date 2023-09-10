@@ -1,4 +1,4 @@
-Modern daily home life quetions:
+Modern daily home life challanges:
 * Who's turn is it to empty the dishwasher?
 * Why is the bathroom fan still on after 2 hours?
 * Who’s turn is it to take out the trash?
@@ -13,17 +13,13 @@ Modern daily home life quetions:
 
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of or at least figure out a way to limit the frustration of some of these common challenges.
 
-
-
-
-# Welcome to my Home Automation Page? Wiki? MANUAL! Woo!
-
 I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
 
-I am not sponsored, I am not promoting specific devices, this is just sharing what I researched with what I was solving for. If you find this content useful, please consider: <br>
+I am not sponsored, I am not promoting specific devices, this is just sharing what I researched for what I was solving for. If you find this content useful, please consider: <br>
 <a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 # Why?
+![Why?](https://github.com/baconphat/homeautomation/wiki_imgs/why.jpg)
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
 
 
@@ -119,8 +115,8 @@ All of these are listed as part of the native Devices & Services built into Home
 |------------ |-------------|
 | :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
 | :x: | Intermediate | Alerts - Dog Fed |
-| :white_check_mark: | Advanced | Alert - Door Opened - Younglings |
-* Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector)
+| :white_check_mark: | Advanced | Alert - Door Opened - Younglings (Story below) |
+| :white_check_mark: | Intermediate | Alert - Front Door Motion Detection (video notification to phones, TV and Theater Projector) |
 * Alert - Garage Service Door Ajar
 * Alert - Gas Detected (Natrual Gas)
 * Alert - Laundry - Dryer
