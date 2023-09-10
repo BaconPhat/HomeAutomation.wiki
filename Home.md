@@ -18,8 +18,8 @@ I am simply sharing what I did, what worked for me, why I did things and most im
 I am not sponsored, I am not promoting specific devices, this is just sharing what I researched for what I was solving for. If you find this content useful, please consider: <br>
 <a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
-# Why?
 ![Why?](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Why.jpg)
+# Why?
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
 
 
