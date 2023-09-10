@@ -24,6 +24,9 @@ I am not sponsored, I am not promoting specific devices, this is just sharing wh
 ![Why?](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Why.jpg)
 # Why?
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
+
+<br>
+<br>
 <br>
 <br>
 
@@ -33,7 +36,12 @@ The first thing, always, you must keep in mind is home security.  This is not a 
 
 Given all the easy gadgets out there like a Flipper Zero, I don’t want my Family’s safety to ever be an option to be at-risk.  That said, I do not have any automated security system or smart door locks. I want to make sure that someone must be physically present to be a risk, so that risk is met with overwhelming force of me in my boxers and my shotgun.  It’s my Family, binary state: risk/no risk.
 
+<br>
+<br>
+<br>
+<br>
 
+![Security](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Guidelines_Than_Actual_Rules.jpg)
 # More guidelines than actual rules... (rules)
 
 1. "The SA": This is guideline #1 in ANY home automation, if this guideline is not followed, the rest does not matter, you’re done reading this, move on with your life:
