@@ -26,6 +26,7 @@ I am not sponsored, I am not promoting specific devices, this is just sharing wh
 What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
 
 
+![Security](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Security.jpg)
 # Security
 The first thing, always, you must keep in mind is home security.  This is not a “I hope my wifi password is not easy to break”, this is very much a “I hope no one war-drives past my house with an antenna inside a Pringles can and takes over my family’s way of being”.  Not to be daisy downer, and of course this is an extreme, but it is serious and needs to be first on the list.
 
