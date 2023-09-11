@@ -76,7 +76,7 @@ If you’ve done any research at all, you have identified that you need widgets 
 <br>
 
 ![Hub](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/HomeAssistant.jpg)
-## Centralized Orchestration (Hub)
+# Centralized Orchestration (Hub)
 I’ve tried multiple solutions:
 
 * Commercial: Alexa, Google Home, HomePod
@@ -97,7 +97,7 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
 <br>
 
 
-## Protocols 
+# Protocols 
 1. Wifi: The most common- you likely have this in your home already, no need to purchase- win! I used nearly 50% of my widgets over wifi.
    - Cost: $$
    - Pro: 
@@ -119,7 +119,12 @@ These protocols are present, have been a around for a while, but they lack 'mesh
 
 There are several others- Matter, Thread, etc. but they are all still 'emerging', and are just now being made available. They are still rough to work with, where as these three have been around for nearly a decade+.
 
-## Hardware I use
+<br>
+<br>
+<br>
+<br>
+
+# Hardware I use
 All of these are listed as part of the native Devices & Services built into Home Assistant, so you don't have to download extras or drivers or anything not already part of the base install.
 <details>
   <summary>Click here to expand</summary>
@@ -152,15 +157,18 @@ All of these are listed as part of the native Devices & Services built into Home
 
 </details>
 
----
----
+<br>
+<br>
+<br>
+<br>
 
-## Automations Index
+# Automations Index
 This is a list of all the automations I have in my home. I keep this current to make sure I have a blueprint of what I'm doing.
 **Key:**
 * :no_entry: = Busted, needs attention
 * :construction: = Under construction, I'm playing with this still, no impact to family.
 * :white_check_mark: = Working and Active in my home
+* :evergreen_tree: = Seasonal, works but disabled until needed.
 
 
 | State | Challenge Level |  Name |
@@ -205,6 +213,11 @@ This is a list of all the automations I have in my home. I keep this current to 
 | :white_check_mark: | Intermediate | Thermostats - Winter - Daytime |
 | :white_check_mark: | Intermediate | Thermostats - Winter - Evenings |
 | :construction: | Advanced | Vacation Simulator |
+
+<br>
+<br>
+<br>
+<br>
 
 # Projects
 
