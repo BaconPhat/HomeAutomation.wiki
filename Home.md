@@ -91,21 +91,39 @@ Last in the list is Open Source.  I played with openHAB for 15 minutes, pass.  I
 
 Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I’m ready to start sorting out communication and bits ‘n bobs.  I would strongly encourage you to look into Home Assistant’s multiple deployment options, I may be going to a container deployment this year, jury is still out.
 
-## Protocols
+<br>
+<br>
+<br>
+<br>
+
+
+## Protocols 
 1. Wifi: The most common- you likely have this in your home already, no need to purchase- win! I used nearly 50% of my widgets over wifi.
-* Pro: 
-  * Easy to deploy
-  * No additional costs
-* Con: 
-  * If not hard wired into mains power (relays), is a massive cost in batteries, even if rechargeable.
-  * Slow- some smart buttons are significantly slower to communicate using wifi
-2. ZWave: This was a solid choice when I started in a previous home, but the switches were either ugly or really stood out from a standard switch, violating guideline #3. I liked the protocol as it is very secure, but it has very limited options in the home automation realm- read hard to find and expensive. This nearly always violates guideline #4.
+   - Cost: $$
+   - Pro: 
+     - Easy to deploy
+     - No additional costs
+   - Con: 
+     - If not hard wired into mains power (inside a wall outlet/light box), is a massive cost in batteries, even if rechargeable.
+     - Slow- some smart buttons are significantly slower to communicate using wifi
+2. ZWave: This was a solid choice when I started in a previous home
+   - Cost: $$$$
+   - Pro:
+     - Very secure - fantastic protocol, used in government use cases
+   - Con:
+     - Switches were either really expensive, ugly or really stood out from a standard switch. This violates guideline #3.  
+     - Devce types/availabillity have very limited options in the home automation realm. This nearly always violates guideline #4.
 3. ZigbBee: This is what the remaining 50% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article), the widgets have a super long battery life – up to a year using only a watch battery.  Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
+4. Bluetooth/NFC:
+These protocols are present, have been a around for a while, but they lack 'mesh' like communication
+
+There are several others- Matter, Thread, etc. but they are all still 'emerging', and are just now being made available. They are still rough to work with, where as these three have been around for nearly a decade+.
 
 ## Hardware I use
 All of these are listed as part of the native Devices & Services built into Home Assistant, so you don't have to download extras or drivers or anything not already part of the base install.
 <details>
   <summary>Click here to expand</sumary>
+  
     * [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
     * [Aquara](https://www.aqara.com/us/products.html)
       * Door and Window Sensor
@@ -131,6 +149,7 @@ All of these are listed as part of the native Devices & Services built into Home
     * [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
     * [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
     * [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
+
 </details>
 
 
@@ -139,39 +158,75 @@ All of these are listed as part of the native Devices & Services built into Home
 | State | Challenge Level |  Name |
 |-------|-----------------|-------|
 | :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
-| :x: | Intermediate | Alerts - Dog Fed |
+| :no_entry: | Intermediate | Alerts - Dog Fed |
 | :white_check_mark: | Advanced | Alert - Door Opened - Younglings (Story below) |
 | :white_check_mark: | Intermediate | Alert - Front Door Motion Detection <br> (video notification to phones, TV and Theater Projector) |
-
-* Alert - Garage Service Door Ajar
-* Alert - Gas Detected (Natrual Gas)
-* Alert - Laundry - Dryer
-* Alert - Laundry - Washer
-* Alert - Low battery level detection
-* Alert - Master Therm - Below 55
-* Bathroom Fan - Basement - Left On
-* Bathroom Fan - Basement - Shower Humidity
-* Bathroom Fan - Elaina - Left On
-* Bathroom Fan - Elaina - Shower Humidity
-* Bathroom Fan - Master - Left On
-* Bathroom Fan - Master - Shower Humidity
-* Bathroom Fan - Master - Water Closet - Left On
-* Bathroom Fan - Powder - Left On
-* Bathroom Fan - Toby_Leo - Left On
-* Bathroom Fan - Toby_Leo - Shower Humidity
-* Bedroom - Master - Magic Button -Lights
-
-
+| :white_check_mark: | Entry | Alert - Garage Service Door Ajar |
+| :white_check_mark: | Entry | Alert - Gas Detected (Natrual Gas) |
+| :construction: | Entry |  Alert - Laundry - Dryer |
+| :construction: | Entry |  Alert - Laundry - Washer |
+| :white_check_mark: | Entry |  Alert - Low battery level detection |
+| :white_check_mark: | Entry |  Alert - Master Therm - Below 55 |
+| :white_check_mark: | Entry |  Bathroom Fan - Basement - Left On |
+| :white_check_mark: | Entry |  Bathroom Fan - Basement - Shower Humidity |
+| :white_check_mark: | Entry |  Bathroom Fan - Elaina - Left On |
+| :white_check_mark: | Entry |  Bathroom Fan - Elaina - Shower Humidity |
+| :white_check_mark: | Entry |  Bathroom Fan - Master - Left On |
+| :white_check_mark: | Entry |  Bathroom Fan - Master - Shower Humidity |
+| :white_check_mark: | Entry |  Bathroom Fan - Master - Water Closet - Left On |
+| :white_check_mark: | Entry |  Bathroom Fan - Powder - Left On |
+| :white_check_mark: | Entry |  Bathroom Fan - Toby_Leo - Left On |
+| :white_check_mark: | Entry |  Bathroom Fan - Toby_Leo - Shower Humidity |
+| :white_check_mark: | Entry |  Bedroom - Master - Magic Button -Lights |
+| :evergreen_tree: | Entry | Christmas Lights - Off |
+| :evergreen_tree: | Entry | Christmas Lights - Windows On |
+| :white_check_mark: | Entry | Coach Lights - On |
+| :white_check_mark: | Entry | Coach Lights - Off |
+| :white_check_mark: | Advanced | Kitchen - Dishwasher - Clean |
+| :white_check_mark: | Advanced | Kitchen - Dishwasher - Dirty |
+| :white_check_mark: | Advanced | Kitchen - Dishwasher - Running | 
+| :white_check_mark: | Entry | Kitchen - Magic Button - Dishwasher Dirty |
+| :white_check_mark: | Entry | Study - Lighting |
+| :white_check_mark: | Intermediate | Study - Magic Button - Camera Hot |
+| :white_check_mark: | Intermediate | Study - Magic Button - On the Air |
+| :white_check_mark: | Intermediate | Theater - Lights - Full Brightness |
+| :white_check_mark: | Intermediate | Theater - Movie - Browsing |
+| :white_check_mark: | Intermediate | Theater - Movie - Done |
+| :white_check_mark: | Intermediate | Theater - Movie - Playing |
+| :white_check_mark: | Intermediate | Theater - Movie - Startup |
+| :white_check_mark: | Intermediate | Thermostats - Winter - Daytime |
+| :white_check_mark: | Intermediate | Thermostats - Winter - Evenings |
+| :construction: | Advanced | Vacation Simulator |
 
 # Projects
 
+## Dishwasher - Dirty/Running/Clean
+**Summary:**
+This is likly the most common issue at home. Here's the end result for the automation- keep in mind, I have a dumb washer, no wifi or connectivity in any way.
+Beginning state of dishes: Dirty.
+1. Load the dishwasher
+2. Start dishwasher with whatever setting you use- I don't monitor state of the dishwasher only its power draw.
+3. Smart plug provides amperage useage. Once the smart plug exceeds 10 AMPs, Home Assistant triggers the _Running_ automation.
+4. Once the cycle(s) are complete, the amerage drops to around 2 (+/-). Home Assistant triggers the _Clean_ automation. Things get interesting here:
+
+
+**Challange:**
+
+**Solution:**
+
+
+**How I Did It:**
+
 ## Porch Lights Timers
 
-**Summary:** This is where Home Assistant started its use in my home. For me, the project started very simply- how do I automate my front porch light?
+**Summary:**
+This is where Home Assistant started its use in my home. For me, the project started very simply- how do I automate my front porch light?
 
-**Challenge:** I have tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup for the seasons. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
+**Challenge:**
+I have tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup for the seasons. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
 
-**Solution:** I was able to install a Shelly 1 in the wall, set Home Assistant to follow the sun, and set trigger for sunset, turn lights on.
+**Solution:**
+I was able to install a Shelly 1 in the wall, set Home Assistant to follow the sun, and set trigger for sunset, turn lights on.
 
 **How I did it:** Tomorrow.
 
