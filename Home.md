@@ -184,6 +184,7 @@ This is a list of all the automations I have in my home. I keep this current to 
 | :construction: | Entry |  Alert - Laundry - Washer |
 | :white_check_mark: | Entry |  Alert - Low battery level detection |
 | :white_check_mark: | Entry |  Alert - Master Therm - Below 55 |
+| :white_check_mark: | Entry |  Alert - Ranbow Time |
 | :white_check_mark: | Entry |  Bathroom Fan - Basement - Left On |
 | :white_check_mark: | Entry |  Bathroom Fan - Basement - Shower Humidity |
 | :white_check_mark: | Entry |  Bathroom Fan - Elaina - Left On |
