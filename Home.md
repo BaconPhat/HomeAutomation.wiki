@@ -124,31 +124,31 @@ All of these are listed as part of the native Devices & Services built into Home
 <details>
   <summary>Click here to expand</summary>
 
-    * [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
-    * [Aquara](https://www.aqara.com/us/products.html)
-      * Door and Window Sensor
-      * Motion Sensor
-      * Temperature and Humidity Sensor
-      * Water Leak Sensor
-      * Vibration Sensor
-      * Mini Switch
-    * [Apple TV 4K](https://www.apple.com/apple-tv-4k/) (both 1st and 2nd Generation)
-    * Broadlink
-      * RM4 Pro
-      * RM4 mini
-    * Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomach the prices of a Nest
-    * Logitech Harmony Hub & Remote
-    * Plex Server
-    * [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
-      * Shelly 1-UL
-      * Shelly 1PM-UL
-      * Shelly 2.5 UL
-      * Shelly Plus Plug US
-      * Shelly Door Window 2
-      * Shelly Gas CNG
-    * [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
-    * [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
-    * [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
+* [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
+* [Aquara](https://www.aqara.com/us/products.html)
+  * Door and Window Sensor
+  * Motion Sensor
+  * Temperature and Humidity Sensor
+  * Water Leak Sensor
+  * Vibration Sensor
+  * Mini Switch
+* [Apple TV 4K](https://www.apple.com/apple-tv-4k/) (both 1st and 2nd Generation)
+* Broadlink
+  * RM4 Pro
+  * RM4 mini
+* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomach the prices of a Nest
+* Logitech Harmony Hub & Remote
+* Plex Server
+* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
+  * Shelly 1-UL
+  * Shelly 1PM-UL
+  * Shelly 2.5 UL
+  * Shelly Plus Plug US
+  * Shelly Door Window 2
+  * Shelly Gas CNG
+* [TP-Link Kasa Smart Light strip](https://www.amazon.com/dp/B09QBD5J7S/ref=twister_B0BTNN85SF?_encoding=UTF8&th=1)
+* [Unifi Network Equipment](https://www.ui.com/) - I am not listing my equipment here for security reasons.  I am using a certal manager, not Cloud, and several cameras and wifi equipment.
+* [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
 
 </details>
 
