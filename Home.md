@@ -122,8 +122,8 @@ There are several others- Matter, Thread, etc. but they are all still 'emerging'
 ## Hardware I use
 All of these are listed as part of the native Devices & Services built into Home Assistant, so you don't have to download extras or drivers or anything not already part of the base install.
 <details>
-  <summary>Click here to expand</sumary>
-  
+  <summary>Click here to expand</summary>
+
     * [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
     * [Aquara](https://www.aqara.com/us/products.html)
       * Door and Window Sensor
