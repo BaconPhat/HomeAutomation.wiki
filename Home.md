@@ -152,8 +152,16 @@ All of these are listed as part of the native Devices & Services built into Home
 
 </details>
 
+---
+---
 
-## Automations Index:
+## Automations Index
+This is a list of all the automations I have in my home. I keep this current to make sure I have a blueprint of what I'm doing.
+**Key:**
+* :no_entry: = Busted, needs attention
+* :construction: = Under construction, I'm playing with this still, no impact to family.
+* :white_check_mark: = Working and Active in my home
+
 
 | State | Challenge Level |  Name |
 |-------|-----------------|-------|
