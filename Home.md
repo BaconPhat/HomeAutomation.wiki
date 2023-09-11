@@ -141,8 +141,9 @@ All of these are listed as part of the native Devices & Services built into Home
 * Broadlink
   * RM4 Pro
   * RM4 mini
-* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldnt stomach the prices of a Nest
+* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldn't stomach the prices of a Nest
 * Logitech Harmony Hub & Remote
+* "On the Air" neon-like sign [from Amazon](https://www.amazon.com/gp/product/B07DBQ5DL9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1)
 * Plex Server
 * [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
   * Shelly 1-UL
