@@ -160,8 +160,6 @@ All of these are listed as part of the native Devices & Services built into Home
 
 <br>
 <br>
-<br>
-<br>
 
 # Automations Index
 This is a list of all the automations I have in my home. I keep this current to make sure I have a blueprint of what I'm doing.
@@ -170,7 +168,7 @@ This is a list of all the automations I have in my home. I keep this current to 
 * :construction: = Under construction, I'm playing with this still, no impact to family.
 * :white_check_mark: = Working and Active in my home
 * :evergreen_tree: = Seasonal, works but disabled until needed.
-
+<br>
 
 | State | Challenge Level |  Name |
 |-------|-----------------|-------|
@@ -265,7 +263,7 @@ You will need to create what Home Assistant calls 'Helpers'. These will be used 
     1. Click on the Helper you just created, then in the upper right hand corner click the cog icon to open the settings.
     1. You will see Home Assistant has assigned an Entity ID, please make note of this as you will be using it in the automation.
     1. For ease in the future, assign an _Area_ if you haven't already.
-    (https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Dishwasther_Status_List.jpg)
+    ![Dishwasher_Status_List](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Dishwasther_Status_List.jpg)
 
   - Kids List:
     1. Lower-right corner, click **Create Helper**.
