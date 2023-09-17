@@ -232,6 +232,7 @@ This is likly the most common issue at home - _"Are the dishes clean?"_.
   <summary>Click here to expand Dishwasher - Dirty/Running/Clean</summary>
 <br>
 
+**Overview**:
 Here's the end result for the automation- keep in mind, I have a dumb washer, no wifi or connectivity in any way.
 Beginning state of dishes: Dirty.
 1. Load the dishwasher
@@ -241,7 +242,7 @@ Beginning state of dishes: Dirty.
 1. Once the dishwather cycle(s) are complete, the watts drop to around 2 (+/-). 
     - Trigger:  the _Clean_ automation. Things get interesting here- I have Home Assistant hold state: Dirty/Running/Clean, and list of kids.  It also has a 'scene', which assigns color to the LED strip.  Once the dishwasher Clean has completed, Home Assistant determines the name of the kid, and their chosen associated color. So the LED now begins alternating between Green (done) and the associated Kid color. This way no one can argue who's turn it is (or limits the arguments)
 
-**Hardware Needed:**
+**Hardware Used:**
 - Shelly smart plug
 - Aquara door contact
 - TP-Link LED strip
@@ -264,6 +265,7 @@ You will need to create what Home Assistant calls 'Helpers'. These will be used 
     1. Click on the Helper you just created, then in the upper right hand corner click the cog icon to open the settings.
     1. You will see Home Assistant has assigned an Entity ID, please make note of this as you will be using it in the automation.
     1. For ease in the future, assign an _Area_ if you haven't already.
+    (https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Dishwasther_Status_List.jpg)
 
   - Kids List:
     1. Lower-right corner, click **Create Helper**.
