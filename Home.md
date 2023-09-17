@@ -127,7 +127,7 @@ There are several others- Matter, Thread, etc. but they are all still 'emerging'
 # Hardware I use
 All of these are listed as part of the native Devices & Services built into Home Assistant, so you don't have to download extras or drivers or anything not already part of the base install.
 <details>
-  <summary>Click here to expand</summary>
+  <summary>Click here to expand the list</summary>
 
 * [RaspberryPi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/), if you can find it the 8GB board
 * [Aquara](https://www.aqara.com/us/products.html)
@@ -223,27 +223,81 @@ This is a list of all the automations I have in my home. I keep this current to 
 
 # Projects
 
+
 ## Dishwasher - Dirty/Running/Clean
 **Summary:**
-This is likly the most common issue at home. Here's the end result for the automation- keep in mind, I have a dumb washer, no wifi or connectivity in any way.
+This is likly the most common issue at home - _"Are the dishes clean?"_.
+
+<details>
+  <summary>Click here to expand Dishwasher - Dirty/Running/Clean</summary>
+<br>
+
+Here's the end result for the automation- keep in mind, I have a dumb washer, no wifi or connectivity in any way.
 Beginning state of dishes: Dirty.
 1. Load the dishwasher
-2. Start dishwasher with whatever setting you use- I don't monitor state of the dishwasher only its power draw.
-3. Smart plug provides amperage useage. Once the smart plug exceeds 10 AMPs, Home Assistant triggers the _Running_ automation.
-4. Once the cycle(s) are complete, the amerage drops to around 2 (+/-). Home Assistant triggers the _Clean_ automation. Things get interesting here:
+    - Trigger: Door contact opened, Home Assistant keeps record of 'state' of the dishwaster, verifies its _"Dirty"_ automation.  The LED light strip glows red for 5 seconds to visually indicate the dishes are dirty.  This is repeated every time the door is opened until the dishwasher has been run.
+1. Start dishwasher with whatever setting you use- I don't monitor state of the dishwasher (because its a dumb dishwasher, no wifi/connectivity.) I only monitor its power draw.
+    - Trigger: Smart plug provides watts used. Once the smart plug exceeds 40 watts, Home Assistant triggers the _"Running"_ automation. The LED light strip glows a running color change between white and blue.
+1. Once the dishwather cycle(s) are complete, the watts drop to around 2 (+/-). 
+    - Trigger:  the _Clean_ automation. Things get interesting here- I have Home Assistant hold state: Dirty/Running/Clean, and list of kids.  It also has a 'scene', which assigns color to the LED strip.  Once the dishwasher Clean has completed, Home Assistant determines the name of the kid, and their chosen associated color. So the LED now begins alternating between Green (done) and the associated Kid color. This way no one can argue who's turn it is (or limits the arguments)
+
+**Hardware Needed:**
+- Shelly smart plug
+- Aquara door contact
+- TP-Link LED strip
+
+**Step 1 - Create Helpers:**
+
+You will need to create what Home Assistant calls 'Helpers'. These will be used to track state of your automation.
+
+  - Dishwasher Status List:
+    1. **Settings** -> **Devices  & services** -> **Helpers**.
+    1. Lower-right corner, click **Create Helper**.
+    1. Scroll down, and select **Dropdown**
+    1. Select a name, I used _Dishwasher Status List_.
+    1. Choose an icon if you would like.
+    1. Add the following options- one item per line, less the bullet points:
+        * Clean
+        * Dirty
+        * Running
+    1. Click **Create**
+    1. Click on the Helper you just created, then in the upper right hand corner click the cog icon to open the settings.
+    1. You will see Home Assistant has assigned an Entity ID, please make note of this as you will be using it in the automation.
+    1. For ease in the future, assign an _Area_ if you haven't already.
+
+  - Kids List:
+    1. Lower-right corner, click **Create Helper**.
+    1. Scroll down, and select **Dropdown**
+    1. Select a name, I used _Kids List_.
+    1. Choose an icon if you would like.
+    1. Add the following options- one item per line, less the bullet points:
+        * Kid 1
+        * Kid 2
+        * Kid 3
+    1. Click **Create**
+    1. Click on the Helper you just created, then in the upper right hand corner click the cog icon to open the settings.
+    1. You will see Home Assistant has assigned an Entity ID, please make note of this as you will be using it in the automation.
+    1. For ease in the future, assign an _Area_ if you haven't already.
+
+**Step 2 - Create Scenes:**
+
+You will need to create what Home Assistant calls Scenes. These can be a collection of devices and entities. For this automation, I wanted 
 
 
-**Challange:**
-
-**Solution:**
 
 
-**How I Did It:**
+</details>
+<br>
+<br>
 
 ## Porch Lights Timers
 
 **Summary:**
 This is where Home Assistant started its use in my home. For me, the project started very simply- how do I automate my front porch light?
+
+<details>
+  <summary>Click here to expand Porch Light Timers </summary>
+<br>
 
 **Challenge:**
 I have tried timers in the past but that was a very static event, meaning if I set the timer for 6:00 PM, in the summer its 9:30 PM before sundown.  This wasted electricity, and during the winter, sundown is around 4:00 PM.  Same challenge with sunup for the seasons. These variants in time make the static time set for the porch lights unusable for what I am trying to automate.  Yes, they do turn things on and off, but not really addressing the desired outcome.
@@ -253,4 +307,4 @@ I was able to install a Shelly 1 in the wall, set Home Assistant to follow the s
 
 **How I did it:** Tomorrow.
 
-
+</details>
