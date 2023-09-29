@@ -1,6 +1,6 @@
-Modern daily home life challanges:
+# Modern, daily, home life challanges:
 * Who's turn is it to empty the dishwasher?
-* Why is the bathroom fan still on after 2 hours?
+* Why is the bathroom fan still on after 2 hours? You know how much it costs to heat this place???
 * Who’s turn is it to take out the trash?
 * Did I turn on/off the porch lights?
 * Are the kids awake or out of their rooms when they shouldn’t be?
@@ -10,23 +10,25 @@ Modern daily home life challanges:
 * Is the laundry dryer done?
 * Are the doors locked?
 * When we go on vacation or some weekend excursion, can I simulate we are still home?
+<br>
+<br>
 
-What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of or at least figure out a way to limit the frustration of some of these common challenges.
+![Why?](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Why.jpg)
+
+# What am I solving for?  Why do this at all? 
+More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of, or at least figure out a way to limit the frustration of some of these common challenges.
 
 I am simply sharing what I did, what worked for me, why I did things and most important how I did them.
 
 I am not sponsored, I am not promoting specific devices, this is just sharing what I researched for what I was solving for. If you find this content useful, please consider: <br>
 <a href="https://www.buymeacoffee.com/baconphat" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
+# What this Isn't
+This is to show you have I did things and set things up that work really well! This is however, NOT a source of how to complete any wireing in your home, use of your appliances, or favorability toward any products. All homes are different, given location and region. I only share how I did my work, living in the United States of America. I have done no sodering, programming of firmware, or anything along those lines. I needed someting that made sense and can be done repeatedly fit for purpose.
+
 <hr>
 <hr>
 
-![Why?](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/Why.jpg)
-# Why?
-What am I solving for?  Why do this at all?  More than just some nerdy playthings, I wanted to really make a positive impact on my family's life by eliminating some of the 
-
-<br>
-<br>
 <br>
 <br>
 
@@ -48,19 +50,17 @@ Given all the easy gadgets out there like a Flipper Zero, I don’t want my Fami
    - SA = Spousal Approval- it’s all that matters
    - Frustration Level = none. If this is violated, you’re done reading this, move on with your life.
    - Neglect = If you’re spending more time on this than you are your spouse/Family, or the perception of or ‘I feel like you don’t spend time with me for this project you’re doing’, you’re done reading this, move on with your life.
-2. Simple To Use: I needed anything I used to be simple for anyone in my family (non-nerdy wife and 5 kids of varying ages) or guests, to be able to operate anything simply and intuitively.
-3. Anti-Ugly: I don't want to see ugly widgets on shelves or odd-looking light switches with multiple buttons on it, or disco-enabled light bulbs or anything that. I want my home to look like a home not a grade-school science fair. In this guideline, your spouse is the volcano, she will erupt, thus violating guideline #1.
-4. Cost: I don’t have an extravagant budget. I don’t own a 3D printer, I don’t want to buy lots of little parts that may or may not work depending on the widgets mood.  I need things that I can order from an Amazon/Target/Walmart to get the job done without spending a fortune. I also wanted to save money- detailed later. 
-5. Time: Time is the greatest cost, in my opinion the greatest commodity anyone has in our world of “instant”. I wanted something I can tinker with when I had time and if not working properly, the house comes to a stand-still, thus violating guideline #1.
-6. TEST IT: This is critical, keep in mind the SA comes in two phases-
-  1. Approval to add a thing.
-  2. It’s been tested, it works, I have simulated kids using/trying to break the thing, it still works. Init.
-7. Least Cloudy: As much locally controlled as possible.  I want to unplug my internet connection and my house remain smart. This allows for the most control, locally stored data and speed.  One challenge is speed with something like Alexa using a zigbee device is latency between when I have an event trigger, to go out to the internet, Jeff Bezos monitoring my house, provide a response, then the action happen.
+1. Simple To Use: I needed anything I used to be simple for anyone in my family (non-nerdy wife and 5 kids of varying ages) or guests, to be able to operate anything simply and intuitively.
+1. Anti-Ugly: I don't want to see ugly widgets on shelves or odd-looking light switches with multiple buttons on it, or disco-enabled light bulbs or anything that. I want my home to look like a home not a grade-school science fair. In this guideline, your spouse is the volcano, she will erupt, thus violating guideline #1.
+1. Cost: I don’t have an extravagant budget. I don’t own a 3D printer, I don’t want to buy lots of little parts that may or may not work depending on the widgets mood.  I need things that I can order from an Amazon/Target/Walmart to get the job done without spending a fortune. I also wanted to save money- detailed later. 
+1. Time: Time is the greatest cost, in my opinion the greatest commodity anyone has in our world of “instant”. I wanted something I can tinker with when I had time and if not working properly, the house comes to a stand-still, thus violating guideline #1.
+1. TEST IT: This is critical, keep in mind the SA comes in two phases-
+    - Approval to add a thing.
+    - It’s been tested, it works, I have simulated kids using/trying to break the thing, it still works. Init.
+1. Least Cloudy: As much locally controlled as possible.  I want to unplug my internet connection and my house remain smart. This allows for the most control, locally stored data and speed.  One challenge is speed with something like Alexa using a zigbee device is latency between when I have an event trigger, to go out to the internet, Jeff Bezos monitoring my house, provide a response, then the action happen.
 
 If you cannot follow these guidelines, the likelihood of you enjoying this or expanding on this beyond what I have, may have you seeing Jesus sooner than anticipated.
 
-<br>
-<br>
 <br>
 <br>
 
@@ -72,40 +72,51 @@ If you’ve done any research at all, you have identified that you need widgets 
 
 <br>
 <br>
-<br>
-<br>
 
 ![Hub](https://github.com/BaconPhat/HomeAutomation/blob/main/wiki_imgs/HomeAssistant.jpg)
 # Centralized Orchestration (Hub)
 I’ve tried multiple solutions:
 
-* Commercial: Alexa, Google Home, HomePod
+## Main Hubs:
+* Commercial: Alexa, Google Home, Apple HomePod
 * Purpose-buit: Hubitat, Google Nest Hub
 * Open Source:  openHAB, Home Assistant
 
-The winner by a wide margin for me is Home Assistant.  Commercial is out.  With Google sunsetting their Nest line, this is a reminder that my smart home needs to be mine, not some corporation that makes a business decision to change something and render my home non-functional.
+## Sub Hubs:
+You name it, they've got it. Any widget you buy, with any protocol you want to use, will offer or denote 'requires hub'. So far, I have been doing exactly what I wanted each widget to do, without purchasing any additional hubs.
 
-Next was purpose-built. Back to Nest being sunset, left Hubitat.  Hubitat was my first IoT device. It’s not easy, it’s very limited in functionality, also limited device interoperability. Nope.
+## Overall Choice
+The winner by a wide margin for me is **Home Assistant**.  
 
-Last in the list is Open Source.  I played with openHAB for 15 minutes, pass.  It was not very clear on how it works; the device list is nearly non-existent and the functionality is challenging.  This left Home Assistant.  I’ve been using Home Assistant for nearly a year now, and I have been more than thrilled with it.  Its intuitive, there are thousands of community members, many many YouTube channels from newb to black belt.  Vast ocean of devices supported and very detailed functionality.
+### Commercial
+With Google sunsetting their Nest line, this is a reminder that my smart home needs to be mine, not some corporation that makes a business decision to change something and render my home non-functional.  I've had no interest in Amazon vaccuming up my personal life with Alexa.  Google Home has the same fate.  Commercial is out.
+
+### Purpose-built
+Hubitat being the only real purpose built, on-prem solution was my first IoT device. Hubitat is not easy, it’s very limited in functionality, also limited device interoperability, as of Q3 2023.
+
+### Open Source.
+I played with openHAB for roughly 15 minutes, hard pass.  It was not very clear on how it works; the device list is nearly non-existent and the functionality is challenging.  This left Home Assistant.
+
+I’ve been using Home Assistant for nearly a year now, and I have been more than thrilled with it.  Its intuitive, there are hudrends of thousands of community members, many many YouTube channels from newb to black belt. The vast ocean of devices supported and very detailed functionality.
+
+The supported device library continues to grow, and Home Assistant is still activly being developed with monthly releases and sub-releases during the course of the month. Upgrading is increadibly easy (point and click), no requirment to know how to code, all GUI driven.  Fantastic win! 
 
 Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I’m ready to start sorting out communication and bits ‘n bobs.  I would strongly encourage you to look into Home Assistant’s multiple deployment options, I may be going to a container deployment this year, jury is still out.
 
-<br>
-<br>
-<br>
-<br>
+**Note:** I will not be going into any detail on how to deploy Home Assistant, as this is already well documented for all the various deployment menthods available.
 
+<br>
+<br>
 
 # Protocols 
-1. Wifi: The most common- you likely have this in your home already, no need to purchase- win! I used nearly 50% of my widgets over wifi.
+1. Wifi: The most common- you likely have this in your home already, no need to purchase- win! I used nearly 60% of my widgets over wifi.
    - Cost: $$
    - Pro: 
      - Easy to deploy
-     - No additional costs
+     - No additional costs (likely)
    - Con: 
-     - If not hard wired into mains power (inside a wall outlet/light box), is a massive cost in batteries, even if rechargeable.
-     - Slow- some smart buttons are significantly slower to communicate using wifi
+     - If not hard wired into mains power (inside a wall outlet/light box/plugged in), is a massive cost in batteries, even if rechargeable.
+     - Slow- some smart buttons are significantly slower to communicate using wifi. I ditched mine for ZigBee.
 2. ZWave: This was a solid choice when I started in a previous home
    - Cost: $$$$
    - Pro:
@@ -113,14 +124,20 @@ Now that I’ve chosen Home Assistant, running on a dedicated RaspberryPi 4, I�
    - Con:
      - Switches were either really expensive, ugly or really stood out from a standard switch. This violates guideline #3.  
      - Devce types/availabillity have very limited options in the home automation realm. This nearly always violates guideline #4.
-3. ZigbBee: This is what the remaining 50% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article), the widgets have a super long battery life – up to a year using only a watch battery.  Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
+3. ZigbBee: This is what the remaining 40% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article). Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
+    - Cost: $$
+    - Pro:
+      - The widgets have a super long battery life, up to a year using only a watch battery!
+      - VERY easy to setup
+      - Universal - Zigbee is the protocol, no need to buy 'the required hub'. The hub does offer some benifits, but I can pair any ZigBee device wihout any issues of loss of functionality.
+    - Cons:
+      - Without the hub, currently, you cannot upgrade the firmware over the air. Possible miss on any bug fixes.
 4. Bluetooth/NFC:
 These protocols are present, have been a around for a while, but they lack 'mesh' like communication
 
-There are several others- Matter, Thread, etc. but they are all still 'emerging', and are just now being made available. They are still rough to work with, where as these three have been around for nearly a decade+.
+## Honerable Mention
+There are several other protocols- Matter, Thread, etc. but they are all still 'emerging', and are just now being made available from device manufacturers. They are still rough to work with, where as the four above have been around for nearly a decade+.
 
-<br>
-<br>
 <br>
 <br>
 
@@ -141,11 +158,11 @@ All of these are listed as part of the native Devices & Services built into Home
 * Broadlink
   * RM4 Pro
   * RM4 mini
-* Honeywell - This does violate the Guidelines, it is Cloud Only, but I couldn't stomach the prices of a Nest
+* Honeywell - This does violate the Guidelines, it is Cloud only, but nearly all thermistats are Cloud only.
 * Logitech Harmony Hub & Remote
 * "On the Air" neon-like sign [from Amazon](https://www.amazon.com/gp/product/B07DBQ5DL9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1)
 * Plex Server
-* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered)
+* [Shelly](https://www.shelly.cloud/en-us/products/shop#unfiltered) (And lots of them)
   * Shelly 1-UL
   * Shelly 1PM-UL
   * Shelly 2.5 UL
@@ -157,6 +174,11 @@ All of these are listed as part of the native Devices & Services built into Home
 * [Zigbee Dongle](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus-p/)
 
 </details>
+
+<br>
+<br>
+
+# Hardware Setup
 
 <br>
 <br>
@@ -230,9 +252,10 @@ This is likly the most common issue at home - _"Are the dishes clean?"_.
   <summary>Click here to expand Dishwasher - Dirty/Running/Clean</summary>
 <br>
 
-**Overview**:
+### Overview
 Here's the end result for the automation- keep in mind, I have a dumb washer, no wifi or connectivity in any way.
 Beginning state of dishes: Dirty.
+
 1. Load the dishwasher
     - Trigger: Door contact opened, Home Assistant keeps record of 'state' of the dishwaster, verifies its _"Dirty"_ automation.  The LED light strip glows red for 5 seconds to visually indicate the dishes are dirty.  This is repeated every time the door is opened until the dishwasher has been run.
 1. Start dishwasher with whatever setting you use- I don't monitor state of the dishwasher (because its a dumb dishwasher, no wifi/connectivity.) I only monitor its power draw.
@@ -240,12 +263,15 @@ Beginning state of dishes: Dirty.
 1. Once the dishwather cycle(s) are complete, the watts drop to around 2 (+/-). 
     - Trigger:  the _Clean_ automation. Things get interesting here- I have Home Assistant hold state: Dirty/Running/Clean, and list of kids.  It also has a 'scene', which assigns color to the LED strip.  Once the dishwasher Clean has completed, Home Assistant determines the name of the kid, and their chosen associated color. So the LED now begins alternating between Green (done) and the associated Kid color. This way no one can argue who's turn it is (or limits the arguments)
 
-**Hardware Used:**
+### Hardware Used
 - Shelly smart plug
 - Aquara door contact
 - TP-Link LED strip
 
-**Step 1 - Create Helpers:**
+#### Hardware Setup, Step 1:
+Using your door sensor, pair the door sensor to Home Assistant. 
+
+### Step 1 - Create Helpers
 
 You will need to create what Home Assistant calls 'Helpers'. These will be used to track state of your automation.
 
@@ -253,7 +279,7 @@ You will need to create what Home Assistant calls 'Helpers'. These will be used 
     1. **Settings** -> **Devices  & services** -> **Helpers**.
     1. Lower-right corner, click **Create Helper**.
     1. Scroll down, and select **Dropdown**
-    1. Select a name, I used _Dishwasher Status List_.
+    1. Enter a name, I used _Dishwasher Status List_.
     1. Choose an icon if you would like.
     1. Add the following options- one item per line, less the bullet points:
         * Clean
@@ -268,7 +294,7 @@ You will need to create what Home Assistant calls 'Helpers'. These will be used 
   - Kids List:
     1. Lower-right corner, click **Create Helper**.
     1. Scroll down, and select **Dropdown**
-    1. Select a name, I used _Kids List_.
+    1. Enter a name, I used _Kids List_.
     1. Choose an icon if you would like.
     1. Add the following options- one item per line, less the bullet points:
         * Kid 1
@@ -279,11 +305,18 @@ You will need to create what Home Assistant calls 'Helpers'. These will be used 
     1. You will see Home Assistant has assigned an Entity ID, please make note of this as you will be using it in the automation.
     1. For ease in the future, assign an _Area_ if you haven't already.
 
-**Step 2 - Create Scenes:**
+### Step 2 - Create Scenes
+You will need to create what Home Assistant calls Scenes. These can be a collection of devices and entities, in an existing state - "Kitchen light, on" for example. For this automation, I wanted to make sure each Kid has an associated color that the LED light strip can illuminate. So, Kid 1 has Orange, Kid 2 has Purple, Kid 3 has Blue. That way when the dishwasher cycle is complete, you can see the light flashing between Green and "Kid Color X".
+ 1. **Settings** -> **Auomations and Integrations** -> **Scenes**.
+ 1. Lower-right corner, click **Create Scene**.
 
-You will need to create what Home Assistant calls Scenes. These can be a collection of devices and entities. For this automation, I wanted 
-
-
+### Step 3 - Create Automation
+FINALLY! Time to put it all together.  For now, for where I'm at in this journey, I created 3 different automations. In my mind, this simplified the automations and any troubleshooting I needed to do.  I'm certain some black-belt Home Assistant would be able to put this all together in one go, but I'm not there yet, nor do I plan to. I know my willingness to figet and my Family's willingness to put up with it (sort of guideline #1).
+#### Automation 1: Dirty
+ 1. **Settings** -> **Auomations and Integrations**.
+ 1. Lower-right corner, click **Create automation**.
+ 1. Select **Create new automation**.
+ 1. Trigger: 
 
 
 </details>
