@@ -124,14 +124,14 @@ Now that Iâ€™ve chosen Home Assistant, running on a dedicated RaspberryPi 4, Iâ€
    - Con:
      - Switches were either really expensive, ugly or really stood out from a standard switch. This violates guideline #3.  
      - Devce types/availabillity have very limited options in the home automation realm. This nearly always violates guideline #4.
-3. ZigbBee: This is what the remaining 40% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article). Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
+3. Zigbee: This is what the remaining 40% of my widgets are using.  The protocol is mostly secure, (dive into this on google, outside the scope of this article). Most everything I have purchase for door contacts, humidity sensors, vibration sensors, smart buttons, etc. are all using the ZigBee.
     - Cost: $$
     - Pro:
       - The widgets have a super long battery life, up to a year using only a watch battery!
       - VERY easy to setup
       - Universal - Zigbee is the protocol, no need to buy 'the required hub'. The hub does offer some benifits, but I can pair any ZigBee device wihout any issues of loss of functionality.
     - Cons:
-      - Without the hub, currently, you cannot upgrade the firmware over the air. Possible miss on any bug fixes.
+      - Without the hub, currently, you cannot upgrade the firmware over the air. Possible miss on any bug fixes.  Thus far, no issues to report.
 4. Bluetooth/NFC:
 These protocols are present, have been a around for a while, but they lack 'mesh' like communication
 
@@ -178,11 +178,6 @@ All of these are listed as part of the native Devices & Services built into Home
 <br>
 <br>
 
-# Hardware Setup
-
-<br>
-<br>
-
 # Automations Index
 This is a list of all the automations I have in my home. I keep this current to make sure I have a blueprint of what I'm doing.
 **Key:**
@@ -195,7 +190,6 @@ This is a list of all the automations I have in my home. I keep this current to 
 | State | Challenge Level |  Name |
 |-------|-----------------|-------|
 | :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
-| :no_entry: | Intermediate | Alerts - Dog Fed |
 | :white_check_mark: | Advanced | Alert - Door Opened - Younglings (Story below) |
 | :white_check_mark: | Intermediate | Alert - Front Door Motion Detection <br> (video notification to phones, TV and Theater Projector) |
 | :white_check_mark: | Entry | Alert - Garage Service Door Ajar |
@@ -234,10 +228,8 @@ This is a list of all the automations I have in my home. I keep this current to 
 | :white_check_mark: | Intermediate | Theater - Movie - Startup |
 | :white_check_mark: | Intermediate | Thermostats - Winter - Daytime |
 | :white_check_mark: | Intermediate | Thermostats - Winter - Evenings |
-| :construction: | Advanced | Vacation Simulator |
+| :white_check_mark: | Advanced | Vacation Simulator |
 
-<br>
-<br>
 <br>
 <br>
 
