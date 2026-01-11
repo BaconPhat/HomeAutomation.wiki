@@ -189,7 +189,7 @@ This is a list of all the automations I have in my home. I keep this current to 
 
 | State | Challenge Level |  Name |
 |-------|-----------------|-------|
-| :white_check_mark: | Entry | Alerts - Cell Phones - Charge me! |
+| :white_check_mark: | Entry | [Alerts - Cell Phones - Charge me!](#cell-chargeme) |
 | :white_check_mark: | Advanced | Alert - Door Opened - Younglings (Story below) |
 | :white_check_mark: | Intermediate | Alert - Front Door Motion Detection <br> (video notification to phones, TV and Theater Projector) |
 | :white_check_mark: | Entry | Alert - Garage Service Door Ajar |
@@ -214,9 +214,7 @@ This is a list of all the automations I have in my home. I keep this current to 
 | :evergreen_tree: | Entry | Christmas Lights - Windows On |
 | :white_check_mark: | Entry | Coach Lights - On |
 | :white_check_mark: | Entry | Coach Lights - Off |
-| :white_check_mark: | Advanced | Kitchen - Dishwasher - Clean |
-| :white_check_mark: | Advanced | Kitchen - Dishwasher - Dirty |
-| :white_check_mark: | Advanced | Kitchen - Dishwasher - Running | 
+| :white_check_mark: | Advanced | [Kitchen - Dishwasher (Who's turn is it, clean or dirty?)](#dishwasher) |
 | :white_check_mark: | Entry | Kitchen - Magic Button - Dishwasher Dirty |
 | :white_check_mark: | Entry | Study - Lighting |
 | :white_check_mark: | Intermediate | Study - Magic Button - Camera Hot |
@@ -235,10 +233,17 @@ This is a list of all the automations I have in my home. I keep this current to 
 
 # Projects
 
+<a id="cell-chargeme"></a>
+## Alerts - Cell Phones - Charge me!
+**Summary:**
+My kids consistantly forget to charge their phones before school.  This automation reminds them the night before school, at 7:30, to plug in their phones!
 
+
+
+<a id="dishwasher"></a>
 ## Dishwasher - Dirty/Running/Clean
 **Summary:**
-This is likly the most common issue at home - _"Are the dishes clean?"_.
+This is likly the most common issue at home - _"Are the dishes clean?"_, or _"Who's turn is it to do the dishes?"_.
 
 <details>
   <summary>Click here to expand Dishwasher - Dirty/Running/Clean</summary>
@@ -305,7 +310,7 @@ You will need to create what Home Assistant calls Scenes. These can be a collect
 ### Step 3 - Create Automation
 FINALLY! Time to put it all together.  For now, for where I'm at in this journey, I created 3 different automations. In my mind, this simplified the automations and any troubleshooting I needed to do.  I'm certain some black-belt Home Assistant would be able to put this all together in one go, but I'm not there yet, nor do I plan to. I know my willingness to figet and my Family's willingness to put up with it (sort of guideline #1).
 #### Automation 1: Dirty
- 1. **Settings** -> **Auomations and Integrations**.
+ 1. **Settings** -> **Automations and Integrations**.
  1. Lower-right corner, click **Create automation**.
  1. Select **Create new automation**.
  1. Trigger: 
